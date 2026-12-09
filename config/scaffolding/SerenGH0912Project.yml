@@ -28,6 +28,20 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1227
+- serviceName: project.serengh0912.integrations:en
+  packages:
+  - name: SerenGH0912Project
+    version: "1.0"
+  - name: MultiplyPublicService
+    version: "6.0"
+- serviceName: pub.security:encrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1227
+- serviceName: pub.security:decrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1227
 - serviceName: project.serengh0912.streaming.connections:EmbeddedMessaging
   packages:
   - name: SerenGH0912Project
